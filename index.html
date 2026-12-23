@@ -137,7 +137,7 @@
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
             </svg>
           </div>
-          <input type="text" id="searchInput" placeholder="名前、会社名、エリア、機材、CAD、PR文からリアルタイム検索..."
+          <input type="text" id="searchInput" placeholder="名前、会社名、エリア、機材、CAD、TS、PR文からリアルタイム検索..."
                  class="w-full pl-10 pr-4 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl text-navy-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-teal-600/30 focus:border-teal-600 transition-colors">
         </div>
 
@@ -147,17 +147,25 @@
                   class="filter-btn active px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium transition-colors bg-navy-900 text-white border border-navy-900">
             すべて
           </button>
-          <button data-filter="現場応援"
+          <button data-filter="CAD：TREND-ONE"
                   class="filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium transition-colors bg-slate-100 text-slate-700 hover:bg-slate-200 border border-transparent">
-            現場応援
+            CAD：TREND-ONE
           </button>
-          <button data-filter="TS・水準"
+          <button data-filter="CAD：WingNeo"
                   class="filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium transition-colors bg-slate-100 text-slate-700 hover:bg-slate-200 border border-transparent">
-            TS・水準
+            CAD：WingNeo
           </button>
-          <button data-filter="CAD・図面整理"
+          <button data-filter="TS：Leica"
                   class="filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium transition-colors bg-slate-100 text-slate-700 hover:bg-slate-200 border border-transparent">
-            CAD・図面整理
+            TS：Leica
+          </button>
+          <button data-filter="GNSS（RTK）"
+                  class="filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium transition-colors bg-slate-100 text-slate-700 hover:bg-slate-200 border border-transparent">
+            GNSS（RTK）
+          </button>
+          <button data-filter="調査士業務一式"
+                  class="filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium transition-colors bg-slate-100 text-slate-700 hover:bg-slate-200 border border-transparent">
+            調査士業務一式
           </button>
           <button data-filter="外注相談・閑散期対応"
                   class="filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium transition-colors bg-slate-100 text-slate-700 hover:bg-slate-200 border border-transparent">
@@ -178,15 +186,15 @@
         <span class="w-1.5 h-5 bg-teal-600 rounded-full inline-block"></span>
         掲載パートナー一覧
       </h2>
-      <span id="resultCount" class="text-xs sm:text-sm font-medium text-slate-500">1名を表示中</span>
+      <span id="resultCount" class="text-xs sm:text-sm font-medium text-slate-500">2名を表示中</span>
     </div>
 
     <!-- パートナーカードグリッド（PC 2カラム / スマホ 1カラム） -->
     <div id="partnerGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
 
       <!-- カード1：有限会社リムテック / 若松 辰樹 -->
-      <article class="partner-card card-hover bg-white rounded-2xl border border-slate-200 overflow-hidden flex flex-col justify-between md:col-span-2"
-               data-tags="外注相談・閑散期対応 共同請負 現場応援 TS・水準 CAD・図面整理"
+      <article class="partner-card card-hover bg-white rounded-2xl border border-slate-200 overflow-hidden flex flex-col justify-between"
+               data-tags="外注相談・閑散期対応 共同請負 現場応援 TS・水準 CAD：WingNeo TS：Leica GNSS（RTK）"
                data-search="有限会社リムテック 若松 辰樹 測量事務所 調査士事務所 人手不足 情報交換 西三河 碧南 西尾 岡崎 安城 刈谷 豊田 名古屋市内 尾張エリア 東三河エリア 在宅 CAD図面作成 トータルステーション TOPCON Sokkia 水準測量 レベル GNSS RTK観測 WingNeo アイサンテクノロジー Leica 外注相談 閑散期対応 共同請負 現場応援 繁忙期 tatsuki@aiwa-s.co.jp">
         <div class="p-6">
           <!-- カード上部：アバターと基本情報 -->
@@ -213,11 +221,11 @@
             <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">#共同請負</span>
             <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">#現場応援</span>
             <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">#TS・水準</span>
-            <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">#CAD・図面整理</span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">#CAD：WingNeo</span>
           </div>
 
           <!-- 詳細情報（対応エリア・機材・CAD/TS） -->
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5">
+          <div class="space-y-4 mb-5">
             <div class="bg-slate-50 rounded-xl p-4 border border-slate-100">
               <h4 class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">対応できるエリア</h4>
               <ul class="text-xs sm:text-sm text-slate-700 space-y-1 leading-relaxed">
@@ -263,9 +271,9 @@
               <svg class="w-4 h-4 text-teal-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
               </svg>
-              <span class="text-xs sm:text-sm font-medium text-navy-900 truncate" id="email-wakamatsu">tatsuki@aiwa-s.co.jp</span>
+              <span class="text-xs sm:text-sm font-medium text-navy-900 truncate">tatsuki@aiwa-s.co.jp</span>
             </div>
-            <button type="button" onclick="copyEmail('tatsuki@aiwa-s.co.jp')"
+            <button type="button" onclick="copyText('tatsuki@aiwa-s.co.jp', 'メールアドレスをコピーしました')"
                     class="shrink-0 inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition-colors">
               <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
@@ -279,6 +287,92 @@
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
             </svg>
             <span>メールで直接相談する</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- カード2：セロ さん -->
+      <article class="partner-card card-hover bg-white rounded-2xl border border-slate-200 overflow-hidden flex flex-col justify-between"
+               data-tags="CAD：TREND-ONE TS：Leica GNSS（RTK） 調査士業務一式"
+               data-search="セロ 土地家屋調査士 測量士 開業1年未満 即戦力パートナー 西三河 碧南 西尾 岡崎 安城 刈谷 豊田 名古屋市内 尾張エリア CAD TREND-ONE TS Leica GNSS RTK観測 土地家屋調査士業務一式 20000 20,000円 土日祝 柔軟 @celery_kurau">
+        <div class="p-6">
+          <!-- カード上部：アバターと基本情報 -->
+          <div class="flex items-start gap-4 mb-5">
+            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-navy-900 to-slate-700 text-white flex items-center justify-center text-base font-bold shadow-sm shrink-0">
+              セロ
+            </div>
+            <div class="min-w-0 flex-1">
+              <h3 class="text-xl font-bold text-navy-900">
+                セロ さん
+              </h3>
+              <p class="text-xs text-slate-500 mt-1">
+                土地家屋調査士・測量士（開業1年未満・即戦力パートナー）
+              </p>
+            </div>
+          </div>
+
+          <!-- スキル・タグ -->
+          <div class="flex flex-wrap gap-1.5 mb-5">
+            <span class="px-2.5 py-1 rounded-lg bg-teal-50 text-teal-700 border border-teal-200 text-xs font-semibold">#CAD：TREND-ONE</span>
+            <span class="px-2.5 py-1 rounded-lg bg-teal-50 text-teal-700 border border-teal-200 text-xs font-semibold">#TS：Leica</span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">#GNSS（RTK観測）</span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">#土地家屋調査士業務一式</span>
+          </div>
+
+          <!-- 詳細情報（対応エリア・参考単価） -->
+          <div class="space-y-4 mb-5">
+            <div class="bg-slate-50 rounded-xl p-4 border border-slate-100">
+              <h4 class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">対応エリア</h4>
+              <ul class="text-xs sm:text-sm text-slate-700 space-y-1 leading-relaxed">
+                <li>・西三河（碧南・西尾・岡崎・安城・刈谷・豊田など）</li>
+                <li>・名古屋市内</li>
+                <li>・尾張エリア</li>
+              </ul>
+            </div>
+
+            <div class="bg-amber-50/70 rounded-xl p-4 border border-amber-200/80">
+              <h4 class="text-xs font-bold text-amber-800/80 tracking-wider mb-1">業務委託・外注の参考単価</h4>
+              <p class="text-xl font-bold text-navy-900">
+                20,000円〜 <span class="text-sm font-semibold text-slate-600">／ 日</span>
+              </p>
+              <p class="text-xs text-slate-600 mt-1">
+                ※作業内容・工程・現地/内業に応じて個別相談
+              </p>
+            </div>
+          </div>
+
+          <!-- 稼働目安・ひとことPR -->
+          <div class="border-t border-slate-100 pt-4">
+            <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">稼働目安・ひとことPR</h4>
+            <div class="bg-slate-50 rounded-xl p-4 border border-slate-100">
+              <p class="text-sm text-slate-700 leading-relaxed">固定の空き曜日はありませんが、2日前までにお問い合わせいただければ土日祝も含め可能な限り対応させていただきます。開業1年未満でスケジュールに余裕があるため、比較的柔軟に調整可能です。土地家屋調査士業務は一通り対応できますので、まずは気軽にご相談ください。</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- カード下部：連絡先（X直接リンク & IDコピー） -->
+        <div class="px-6 py-4 bg-slate-50/80 border-t border-slate-100 space-y-3">
+          <div class="flex items-center justify-between gap-2 bg-white border border-slate-200 rounded-xl px-3 py-2">
+            <div class="flex items-center gap-2 min-w-0">
+              <svg class="w-4 h-4 text-navy-900 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+              <span class="text-xs sm:text-sm font-medium text-navy-900 truncate">@celery_kurau</span>
+            </div>
+            <button type="button" onclick="copyText('@celery_kurau', 'XのID（@celery_kurau）をコピーしました')"
+                    class="shrink-0 inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition-colors">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+              </svg>
+              <span>IDコピー</span>
+            </button>
+          </div>
+          <a href="https://x.com/celery_kurau" target="_blank" rel="noopener noreferrer"
+             class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-navy-900 hover:bg-teal-600 text-white text-xs sm:text-sm font-semibold transition-colors">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+            <span>Xで直接連絡（@celery_kurau）</span>
           </a>
         </div>
       </article>
@@ -420,17 +514,17 @@
       applyFilters();
     }
 
-    // メールアドレスコピー機能（iFrame環境でも確実に動く execCommand 方式）
-    function copyEmail(email) {
+    // コピー機能（メール・X ID共通）
+    function copyText(text, successMsg) {
       try {
         const tempInput = document.createElement('input');
-        tempInput.value = email;
+        tempInput.value = text;
         document.body.appendChild(tempInput);
         tempInput.select();
         tempInput.setSelectionRange(0, 99999);
         document.execCommand('copy');
         document.body.removeChild(tempInput);
-        showToast('コピーしました');
+        showToast(successMsg || 'コピーしました');
       } catch (err) {
         showToast('コピーに失敗しました');
       }
